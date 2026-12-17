@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: atempo
+    runtime: static
+    buildCommand: echo "Atempo"
+    staticPublishPath: ./public
